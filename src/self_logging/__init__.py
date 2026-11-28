@@ -18,7 +18,7 @@ from types import TracebackType
 from .json import JSONFormatter
 from .server import HTTPHandlerArgument
 
-__all__ = ["setup_logging"]
+__all__ = ["HTTPHandlerArgument", "setup_logging"]
 
 
 def setup_logging(
